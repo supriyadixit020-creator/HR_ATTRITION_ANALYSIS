@@ -1,0 +1,138 @@
+================================================================
+PROJECT: HR Employee Attrition Analysis
+DATASET: IBM HR Analytics Employee Attrition Dataset (1,470 employees)
+TOOLS USED: Python (Pandas, Seaborn, Matplotlib) | SQL Server | Power BI
+================================================================
+
+TOP 5 BUSINESS INSIGHTS & RECOMMENDATIONS
+================================================================
+
+INSIGHT 1 — OverTime is the Strongest Attrition Driver
+----------------------------------------------------------------
+Finding:
+Employees who work OverTime churn at 30.53%, compared to only 
+10.44% for those who do not — nearly 3x higher.
+
+Root Cause:
+Extended working hours likely lead to burnout, work-life imbalance, 
+and insufficient compensation for the extra effort.
+
+Recommendation:
+- Introduce mandatory overtime pay/bonus structure
+- Set monthly OverTime hour caps per employee
+- Redistribute workload in teams with chronic overtime patterns
+- Launch a quarterly recognition program for high-contribution employees
+
+Expected Impact:
+Reducing OverTime-driven attrition could lower overall attrition 
+rate by an estimated 4-6%, given OverTime employees represent a 
+significant share of total attrition.
+
+================================================================
+
+INSIGHT 2 — Sales Department Has the Highest Attrition
+----------------------------------------------------------------
+Finding:
+Sales department shows 20.63% attrition — the highest among all 
+departments, followed by HR (19.05%) and R&D (13.84%).
+
+Root Cause:
+Sales roles often involve high targets, commission pressure, and 
+frequent travel, leading to higher stress and burnout.
+
+Recommendation:
+- Conduct exit interviews specifically for Sales team departures
+- Review target-setting and commission structures for fairness
+- Introduce sales-specific wellness and mental health support programs
+
+Expected Impact:
+Targeted retention strategy in Sales could reduce departmental 
+attrition by 5-8%, given it is the single highest-risk department.
+
+================================================================
+
+INSIGHT 3 — Low Job Satisfaction Strongly Correlates with Attrition
+----------------------------------------------------------------
+Finding:
+Employees rating Job Satisfaction as 1 (lowest) churn at 22.84%, 
+nearly double the rate of employees rating it 4 (highest) at 11.33%.
+
+Root Cause:
+Dissatisfaction often stems from lack of growth opportunities, 
+poor management relationships, or role mismatch.
+
+Recommendation:
+- Implement quarterly job satisfaction pulse surveys
+- Create clear career progression paths for low-satisfaction segments
+- Train managers on regular 1-on-1 feedback and recognition practices
+
+Expected Impact:
+Improving satisfaction scores for at-risk employees could prevent 
+an estimated 10-15% of attrition within this segment.
+
+================================================================
+
+INSIGHT 4 — Low-Salary Employees Are at Highest Risk
+----------------------------------------------------------------
+Finding:
+Employees in the "Low" salary category (Monthly Income < $5,000) 
+show a 22% attrition rate, compared to just 9% for "High" salary 
+employees — more than double the risk.
+
+Root Cause:
+Lower compensation reduces financial loyalty and increases 
+susceptibility to competing job offers.
+
+Recommendation:
+- Conduct a market salary benchmarking review for entry-level roles
+- Introduce performance-linked salary increments for low-income tier
+- Offer non-monetary benefits (flexible hours, remote options) as 
+  interim retention levers
+
+Expected Impact:
+Addressing compensation gaps in the Low salary tier could reduce 
+attrition in this group by 8-10%.
+
+================================================================
+
+INSIGHT 5 — High-Risk Employee Segment Requires Immediate Attention
+----------------------------------------------------------------
+Finding:
+153 employees (10.4% of total workforce) fall into the "High Risk" 
+category — defined as employees who work OverTime AND report low 
+Job Satisfaction (rating ≤ 2). This combination represents the 
+company's most vulnerable retention segment.
+
+Root Cause:
+The compounding effect of overwork and dissatisfaction creates the 
+highest probability of resignation.
+
+Recommendation:
+- Create a proactive "High Risk Watchlist" for HR to monitor monthly
+- Schedule immediate 1-on-1 check-ins with all 153 identified employees
+- Prioritize workload reduction and satisfaction improvement for 
+  this specific group before broader company-wide initiatives
+
+Expected Impact:
+Direct intervention with this 153-employee segment could prevent 
+20-30 resignations annually, saving significant rehiring and 
+training costs.
+
+================================================================
+
+OVERALL BUSINESS IMPACT SUMMARY
+----------------------------------------------------------------
+| Metric                            | Value          |
+|------------------------------------|----------------|
+| Total Employees Analyzed           | 1,470          |
+| Overall Attrition Rate             | 16.12%         |
+| Employees Who Left                 | 237            |
+| High-Risk Employees Identified     | 153            |
+| Highest-Risk Department            | Sales (20.63%) |
+| Highest-Risk Factor                | OverTime (3x higher churn) |
+| Average Monthly Income             | $6,500         |
+
+================================================================
+Prepared by: Supriya Dixit
+Date: June 2026
+================================================================
